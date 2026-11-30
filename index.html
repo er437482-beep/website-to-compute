@@ -1,56 +1,96 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <!-- 
-      This is an HTML comment
-      You can write text in a comment and the content won't be visible in the page
-    -->
-
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" href="https://glitch.com/favicon.ico" />
-
-  <!--
-      This is the page head - it contains info the browser uses
-      Like the title, which appears on the browser tab but not inside the page
-      Further down you'll see the content that displays in the page
-    -->
-  <title>Hello World!</title>
-
-  <!-- The website stylesheet -->
+  <meta name="theme-color" content="#f6f1e8" />
+  <meta name="description" content="Celebre conosco o casamento de Erick Ramon e Letícia Monteiro." />
+  <title>Erick & Letícia — Nosso casamento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
-
-  <!-- The website JavaScript file -->
   <script src="/script.js" defer></script>
 </head>
-
 <body>
-  <!--
-      The body includes the content you see in the page
-      Each element is defined using tags, like this <div></div>
-      The attributes like class="wrapper" let us style elements in the CSS
-    -->
-  <div class="wrapper">
-    <div class="content" role="main">
-      <h1 class="title">Oh hi website!</h1>
-      <img src="/cool-website.svg" class="illustration" alt="cool website" />
-      <div class="instructions">
-        <p>
-          Fork <a href="https://github.com/glitchdotcom/website-to-compute">this project</a> and open it in a GitHub Codespace.
-        </p>
-        <p> Follow the steps in the README to deploy your new website to Fastly in a few steps!
-        </p>
+  <div class="announcement"><span class="tiny-star">✳</span> Com carinho, para celebrar um dia muito especial <span class="tiny-star">✳</span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#inicio" aria-label="Erick e Letícia, início">L<span>&</span>E</a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#historia">Nossa história</a><a href="#celebracao">Celebração</a><a href="#presenca">Presença</a><a href="#presentes">Presentes</a>
+    </nav>
+    <button class="icon-button admin-trigger" id="admin-open" type="button" aria-label="Abrir painel local" title="Painel de edição">⚙</button>
+  </header>
 
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grain"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">COM A BÊNÇÃO DE DEUS E DE NOSSAS FAMÍLIAS</p>
+        <div class="hero-monogram" aria-hidden="true">L<span>&</span>E</div>
+        <p class="hero-kicker">com alegria, convidamos você para celebrar</p>
+        <h1><span id="hero-groom">Erick Ramon</span><i>&</i><span id="hero-bride">Letícia Monteiro</span></h1>
+        <div class="gold-rule"><span>✳</span></div>
+        <p class="hero-date" id="hero-date">Uma nova história começa aqui</p>
+        <a class="button button-dark" href="#celebracao">Descubra os detalhes <span>↓</span></a>
       </div>
+      <div class="hero-side-note">UM DIA PARA GUARDAR<br /><span>PARA SEMPRE</span></div>
+      <div class="hero-bottom">L & E <span>·</span> COM AMOR</div>
+      <div class="hero-flower flower-one" aria-hidden="true">❋</div><div class="hero-flower flower-two" aria-hidden="true">✳</div>
+    </section>
 
-      <footer class="footer">
-        <div>
-          <a class="remix" href="https://github.com/glitchdotcom/website-to-compute">🚧 Get your own site</a>
-        </div>
-      </footer>
-    </div>
-  </div>
+    <section class="welcome section-pad" id="historia">
+      <div class="section-label">UMA PROMESSA, UMA VIDA</div>
+      <div class="welcome-grid">
+        <div class="photo-frame"><div class="photo-placeholder"><span class="photo-sun">☼</span><p>O amor merece ser celebrado</p><small>FOTO DOS NOIVOS</small></div><div class="frame-caption">NOSSA HISTÓRIA, EM UM NOVO CAPÍTULO</div></div>
+        <div class="welcome-copy"><span class="ornament">❧</span><h2>O amor nos trouxe<br /><em>até aqui.</em></h2><p class="body-copy">Com o coração cheio de gratidão, queremos compartilhar com você a alegria de dar este passo. Sua presença tornará esse momento ainda mais especial.</p><p class="signature">Com carinho,<br /><span>Erick & Letícia</span></p><div class="countdown-wrap"><div class="countdown-title">CONTAGEM PARA O GRANDE DIA</div><div class="countdown" aria-live="polite"><div><strong id="days">—</strong><span>DIAS</span></div><div><strong id="hours">—</strong><span>HORAS</span></div><div><strong id="minutes">—</strong><span>MIN</span></div><div><strong id="seconds">—</strong><span>SEG</span></div></div></div></div>
+      </div>
+    </section>
+
+    <section class="quote-band"><span class="quote-flower">✳</span><p>“O amor é paciente, o amor é bondoso.”</p><small>1 CORÍNTIOS 13:4</small><span class="quote-flower">✳</span></section>
+
+    <section class="celebration section-pad" id="celebracao">
+      <div class="section-label">COMO SERÁ O NOSSO DIA</div><h2 class="section-title">A celebração</h2><p class="section-intro">Será uma alegria ter você ao nosso lado em cada momento.</p>
+      <div class="event-grid">
+        <article class="event-card"><div class="event-symbol">✦</div><p class="event-type">A CERIMÔNIA</p><h3 id="ceremony-name">Local a definir</h3><p class="event-address" id="ceremony-address">Em breve compartilharemos o endereço.</p><div class="event-meta"><span id="ceremony-date">Data a confirmar</span><span id="ceremony-time">Horário a confirmar</span></div><a class="text-link" id="ceremony-map" href="https://maps.google.com" target="_blank" rel="noreferrer">Abrir no mapa ↗</a></article>
+        <div class="event-divider"><span>e</span></div>
+        <article class="event-card"><div class="event-symbol">❋</div><p class="event-type">A RECEPÇÃO</p><h3 id="reception-name">Local a definir</h3><p class="event-address" id="reception-address">Os detalhes serão atualizados em breve.</p><div class="event-meta"><span id="reception-date">Data a confirmar</span><span id="reception-time">Horário a confirmar</span></div><a class="text-link" id="reception-map" href="https://maps.google.com" target="_blank" rel="noreferrer">Abrir no mapa ↗</a></article>
+      </div>
+      <div class="family-note"><span>✧</span><p>Em breve, compartilharemos também os nomes de nossos pais e queridos padrinhos.</p><span>✧</span></div>
+    </section>
+
+    <section class="rsvp-section" id="presenca"><div class="rsvp-decor">L&E</div><div class="rsvp-content"><div class="section-label light">SUA PRESENÇA É NOSSO PRESENTE</div><h2>Podemos contar<br /><em>com você?</em></h2><p>Por favor, confirme sua presença até a data indicada no seu convite.</p>
+      <form id="rsvp-form" class="rsvp-form">
+        <label>Seu nome completo<input name="name" required autocomplete="name" placeholder="Como devemos identificar você?" /></label>
+        <label>Você poderá estar conosco?<select name="status" required><option value="">Selecione uma opção</option><option value="confirmed">Sim, estarei presente!</option><option value="declined">Infelizmente, não poderei ir</option></select></label>
+        <label id="companions-field">Acompanhantes (além de você)<select name="companions"><option value="0">Nenhum</option><option value="1">1 acompanhante</option><option value="2">2 acompanhantes</option><option value="3">3 acompanhantes</option><option value="4">4 acompanhantes</option><option value="5">5 acompanhantes</option></select></label>
+        <label>Uma observação para os noivos <textarea name="note" rows="3" placeholder="Opcional"></textarea></label>
+        <button class="button button-gold" type="submit">Enviar confirmação <span>→</span></button><p class="form-message" id="rsvp-message" aria-live="polite"></p>
+      </form>
+      <small class="privacy-note">Sua resposta fica salva neste navegador nesta versão inicial. Não informe dados sensíveis.</small>
+    </div></section>
+
+    <section class="gifts section-pad" id="presentes"><div class="section-label">UM GESTO DE CARINHO</div><h2 class="section-title">Presentes</h2><p class="gift-message">Sua presença é o maior presente. Se desejar nos presentear, em breve compartilharemos por aqui algumas sugestões com muito carinho.</p><div class="gift-box">✧<span>A lista de presentes será atualizada pelos noivos.</span>✧</div><div class="pix-box"><div><small>PIX DOS NOIVOS</small><p id="pix-display">Chave Pix a ser informada</p></div><button class="button button-outline" id="copy-pix" type="button">Copiar chave</button></div></section>
+
+    <section class="share-section"><div><p class="section-label">COMPARTILHE ESTE MOMENTO</p><h2>Com quem você ama.</h2></div><div class="share-actions"><button class="share-button" id="share-whatsapp" type="button"><span>◉</span> WhatsApp</button><button class="share-button" id="share-native" type="button"><span>↗</span> Compartilhar</button><button class="share-button" id="show-qr" type="button"><span>▦</span> Ver QR Code</button></div><div class="qr-panel" id="qr-panel" hidden><img id="qr-image" alt="QR Code para abrir este convite" /><p>Aponte a câmera do celular para abrir o convite</p></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark" href="#inicio">L<span>&</span>E</a><p>Com amor, Erick Ramon & Letícia Monteiro</p><small>FEITO PARA CELEBRAR O AMOR</small><button class="footer-admin" id="admin-open-footer" type="button">Editar este convite neste navegador</button></footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="admin-drawer" id="admin-drawer" aria-labelledby="admin-title" aria-modal="true" role="dialog" hidden>
+    <div class="drawer-head"><div><span class="section-label">FERRAMENTAS DE EDIÇÃO</span><h2 id="admin-title">Painel do convite</h2></div><button class="icon-button" id="admin-close" type="button" aria-label="Fechar painel">×</button></div>
+    <div class="local-warning"><strong>Versão inicial — armazenamento local</strong><br />As alterações e respostas ficam apenas neste navegador. Este painel não tem login nem sincronização e não deve ser usado para dados reais de convidados. Para publicar e usar com segurança, será necessário conectar um backend e autenticação.</div>
+    <form id="settings-form" class="settings-form">
+      <h3>Casal e data</h3><label>Nome do noivo<input name="groom" /></label><label>Nome da noiva<input name="bride" /></label><label>Data e hora<input name="weddingDate" type="datetime-local" /></label>
+      <h3>Cerimônia</h3><label>Nome do local<input name="ceremonyName" /></label><label>Endereço<input name="ceremonyAddress" /></label><label>Horário<input name="ceremonyTime" type="time" /></label>
+      <h3>Recepção</h3><label>Nome do local<input name="receptionName" /></label><label>Endereço<input name="receptionAddress" /></label><label>Horário<input name="receptionTime" type="time" /></label>
+      <h3>Presentes</h3><label>Chave Pix<input name="pixKey" placeholder="Deixe em branco até definir" /></label>
+      <button class="button button-dark save-settings" type="submit">Salvar neste navegador</button>
+    </form>
+    <div class="admin-stats"><h3>Respostas neste navegador</h3><div class="stats-grid"><div><strong id="stat-total">0</strong><span>RESPOSTAS</span></div><div><strong id="stat-confirmed">0</strong><span>CONFIRMADOS</span></div><div><strong id="stat-declined">0</strong><span>RECUSADOS</span></div><div><strong id="stat-guests">0</strong><span>PESSOAS</span></div></div><button class="text-link" id="export-rsvp" type="button">Exportar respostas (CSV) ↓</button><button class="text-link danger-link" id="clear-rsvp" type="button">Apagar respostas deste navegador</button></div>
+    <p class="drawer-footnote">Esta edição não altera uma versão publicada do site nem cria um sistema seguro de administração.</p>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
-
 </html>
